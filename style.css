@@ -1,0 +1,42 @@
+/* Universal selector to reset margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style the body (entire page) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Style headings */
+h1 {
+    color: #00539f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Style a specific class */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Style links */
+a {
+    color: #ff9500;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
